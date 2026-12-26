@@ -1,34 +1,275 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="id">
-https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4497627363989831<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090510"><meta name="description" content="Vorin Games — mini game gratis langsung dari browser, tanpa deposit dan taruhan.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090510">
+<meta name="description" content="Vorin Games — mini game gratis langsung dari browser, tanpa deposit dan taruhan.">
 <title>Vorin Games — Play • Relax • Repeat</title>
+
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4497627363989831"
+crossorigin="anonymous"></script>
+
 <style>
-:root{--bg:#080510;--panel:#130b22;--purple:#a855f7;--pink:#ec38ff;--cyan:#28d7ff;--muted:#c7bdd8;--line:#392052}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#35105d 0%,#10091b 42%,var(--bg) 75%);color:#fff;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}header{position:sticky;top:0;z-index:5;background:#090510eF;border-bottom:1px solid #8b25d9;backdrop-filter:blur(12px)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-1px;font-size:clamp(20px,3vw,29px)}.mark{width:46px;height:46px;display:grid;place-items:center;border:2px solid var(--pink);border-radius:14px;background:linear-gradient(145deg,#45106c,#12091e);color:#fff;font-size:27px;font-style:italic;text-shadow:0 0 12px var(--pink);box-shadow:0 0 18px #b42cff88}.brand small{display:block;color:#d88aff;font-size:9px;letter-spacing:3px;margin-top:2px}.links{display:flex;gap:24px;color:#e8d9f7;font-size:14px}.links a:hover{color:#e879ff}.pill{border:1px solid #8e29da;border-radius:99px;padding:10px 15px;color:#f2d9ff;background:#260d3e;font-size:12px;font-weight:800}.hero{padding:68px 0 54px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;min-height:370px}.eyebrow{display:inline-block;color:#f3caff;border:1px solid #8534bb;background:#240d38;border-radius:99px;padding:8px 13px;font-size:11px;font-weight:900;letter-spacing:1.3px}.hero h1{font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-3px;margin:19px 0 8px}.grad{background:linear-gradient(90deg,#fff,#e879ff 55%,#9c4dff);-webkit-background-clip:text;background-clip:text;color:transparent}.tagline{color:#e9a5ff;font-weight:900;letter-spacing:3px;font-size:clamp(13px,2vw,18px)}.hero p{color:var(--muted);line-height:1.7;max-width:560px}.hero-art{min-height:250px;display:grid;place-items:center;position:relative}.orb{width:min(290px,70vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#4a167a 0%,#1a0c2c 48%,#090510 70%);border:1px solid #b54aff;box-shadow:0 0 35px #a020ff88,inset 0 0 45px #7c20bd55;transform:rotate(-8deg)}.controller{font-size:120px;filter:drop-shadow(0 0 18px #c13dff);transform:rotate(8deg)}.orbit{position:absolute;width:320px;height:120px;border:3px solid #b53dff;border-left-color:transparent;border-right-color:#28d7ff;border-radius:50%;transform:rotate(-25deg);filter:drop-shadow(0 0 9px #a855f7)}.section-title{display:flex;align-items:center;gap:14px;margin:12px 0 22px}.section-title:before,.section-title:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#8b28d7)}.section-title:after{background:linear-gradient(90deg,#8b28d7,transparent)}.section-title h2{font-size:21px;margin:0}.games{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:35px}.game{background:linear-gradient(145deg,#1b0d2c,#0d0817);border:1px solid #69309a;border-radius:20px;padding:22px;box-shadow:0 10px 30px #0007;transition:.2s}.game:hover{transform:translateY(-5px);box-shadow:0 0 24px #9d39df55;border-color:#c05cff}.game .emoji{font-size:42px}.game h3{margin:12px 0 8px}.game p{color:var(--muted);font-size:14px;line-height:1.6;min-height:66px}.btn{border:0;border-radius:12px;padding:12px 16px;font-weight:900;color:white;background:linear-gradient(90deg,#6d28d9,#bd32ed);box-shadow:0 0 18px #9d39df55;cursor:pointer;width:100%;font-size:14px}.btn:hover{filter:brightness(1.15)}.about{border:1px solid #6e2ba1;background:linear-gradient(100deg,#210d35,#12091d);border-radius:18px;padding:22px 24px;margin:5px 0 42px;color:#d8c9e6;line-height:1.7}.about strong{color:#fff}.about h2{margin:0 0 7px;color:white;font-size:18px}.about p{margin:0;font-size:14px}.game-area{display:none;background:#120a1d;border:1px solid #8b35c5;border-radius:18px;padding:22px;margin:0 0 35px;text-align:center;box-shadow:0 0 25px #8b35c533}.game-area.show{display:block}.game-area h3{margin-top:0}.game-area input{background:#090510;border:1px solid #8241ad;border-radius:10px;color:white;padding:12px;width:110px;font-size:18px;text-align:center}.game-area .btn{max-width:220px;margin:8px auto}.msg{color:#e6b4ff;min-height:25px}.memory-grid{display:grid;grid-template-columns:repeat(4, minmax(48px,72px));justify-content:center;gap:9px;margin:15px}.memory-card{height:66px;border:1px solid #a34de0;border-radius:12px;background:#26113c;color:white;font-size:27px;cursor:pointer}.memory-card:disabled{opacity:1;background:#42156a}.reaction-box{height:120px;max-width:430px;margin:15px auto;border-radius:14px;display:grid;place-items:center;background:#321044;border:1px solid #9b46d4;font-weight:900;cursor:pointer;padding:15px}.reaction-box.ready{background:#0d9b62;border-color:#53ffb4}.reaction-box.wait{background:#9b1d54}.foot{border-top:1px solid #51206f;color:#a99ab8;text-align:center;padding:24px 0;font-size:13px}.foot b{color:#e7b4ff}@media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;padding:48px 0 30px;text-align:center}.hero p{margin-inline:auto}.hero-art{min-height:210px}.orb{width:210px}.controller{font-size:90px}.orbit{width:235px;height:90px}.games{grid-template-columns:1fr}.game p{min-height:0}.nav{height:66px}.pill{font-size:10px;padding:8px 10px}}
+:root{--bg:#080510;--panel:#130b22;--purple:#a855f7;--pink:#ec38ff;--cyan:#28d7ff;--muted:#c7bdd8;--line:#392052}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -20%,#35105d 0%,#10091b 42%,var(--bg) 75%);color:#fff;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#090510ef;border-bottom:1px solid #8b25d9;backdrop-filter:blur(12px)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-1px;font-size:clamp(20px,3vw,29px)}
+.mark{width:46px;height:46px;display:grid;place-items:center;border:2px solid var(--pink);border-radius:14px;background:linear-gradient(145deg,#45106c,#12091e);color:#fff;font-size:27px;font-style:italic;text-shadow:0 0 12px var(--pink);box-shadow:0 0 18px #b42cff88}
+.brand small{display:block;color:#d88aff;font-size:9px;letter-spacing:3px;margin-top:2px}
+.links{display:flex;gap:24px;color:#e8d9f7;font-size:14px}
+.links a:hover{color:#e879ff}
+.pill{border:1px solid #8e29da;border-radius:99px;padding:10px 15px;color:#f2d9ff;background:#260d3e;font-size:12px;font-weight:800}
+.hero{padding:68px 0 54px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;min-height:370px}
+.eyebrow{display:inline-block;color:#f3caff;border:1px solid #8534bb;background:#240d38;border-radius:99px;padding:8px 13px;font-size:11px;font-weight:900;letter-spacing:1.3px}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-3px;margin:19px 0 8px}
+.grad{background:linear-gradient(90deg,#fff,#e879ff 55%,#9c4dff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tagline{color:#e9a5ff;font-weight:900;letter-spacing:3px;font-size:clamp(13px,2vw,18px)}
+.hero p{color:var(--muted);line-height:1.7;max-width:560px}
+.hero-art{min-height:250px;display:grid;place-items:center;position:relative}
+.orb{width:min(290px,70vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#4a167a 0%,#1a0c2c 48%,#090510 70%);border:1px solid #b54aff;box-shadow:0 0 35px #a020ff88,inset 0 0 45px #7c20bd55;transform:rotate(-8deg)}
+.controller{font-size:120px;filter:drop-shadow(0 0 18px #c13dff);transform:rotate(8deg)}
+.orbit{position:absolute;width:320px;height:120px;border:3px solid #b53dff;border-left-color:transparent;border-right-color:#28d7ff;border-radius:50%;transform:rotate(-25deg);filter:drop-shadow(0 0 9px #a855f7)}
+.section-title{display:flex;align-items:center;gap:14px;margin:12px 0 22px}
+.section-title:before,.section-title:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#8b28d7)}
+.section-title:after{background:linear-gradient(90deg,#8b28d7,transparent)}
+.section-title h2{font-size:21px;margin:0}
+.games{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:35px}
+.game{background:linear-gradient(145deg,#1b0d2c,#0d0817);border:1px solid #69309a;border-radius:20px;padding:22px;box-shadow:0 10px 30px #0007;transition:.2s}
+.game:hover{transform:translateY(-5px);box-shadow:0 0 24px #9d39df55;border-color:#c05cff}
+.game .emoji{font-size:42px}
+.game h3{margin:12px 0 8px}
+.game p{color:var(--muted);font-size:14px;line-height:1.6;min-height:66px}
+.btn{border:0;border-radius:12px;padding:12px 16px;font-weight:900;color:white;background:linear-gradient(90deg,#6d28d9,#bd32ed);box-shadow:0 0 18px #9d39df55;cursor:pointer;width:100%;font-size:14px}
+.btn:hover{filter:brightness(1.15)}
+.about{border:1px solid #6e2ba1;background:linear-gradient(100deg,#210d35,#12091d);border-radius:18px;padding:22px 24px;margin:5px 0 42px;color:#d8c9e6;line-height:1.7}
+.about strong{color:#fff}
+.about h2{margin:0 0 7px;color:white;font-size:18px}
+.about p{margin:0;font-size:14px}
+.game-area{display:none;background:#120a1d;border:1px solid #8b35c5;border-radius:18px;padding:22px;margin:0 0 35px;text-align:center;box-shadow:0 0 25px #8b35c533}
+.game-area.show{display:block}
+.game-area h3{margin-top:0}
+.game-area input{background:#090510;border:1px solid #8241ad;border-radius:10px;color:white;padding:12px;width:110px;font-size:18px;text-align:center}
+.game-area .btn{max-width:220px;margin:8px auto}
+.msg{color:#e6b4ff;min-height:25px}
+.memory-grid{display:grid;grid-template-columns:repeat(4,minmax(48px,72px));justify-content:center;gap:9px;margin:15px}
+.memory-card{height:66px;border:1px solid #a34de0;border-radius:12px;background:#26113c;color:white;font-size:27px;cursor:pointer}
+.memory-card:disabled{opacity:1;background:#42156a}
+.reaction-box{height:120px;max-width:430px;margin:15px auto;border-radius:14px;display:grid;place-items:center;background:#321044;border:1px solid #9b46d4;font-weight:900;cursor:pointer;padding:15px}
+.reaction-box.ready{background:#0d9b62;border-color:#53ffb4}
+.reaction-box.wait{background:#9b1d54}
+.foot{border-top:1px solid #51206f;color:#a99ab8;text-align:center;padding:24px 0;font-size:13px}
+.foot b{color:#e7b4ff}
+@media(max-width:760px){
+.links{display:none}
+.hero{grid-template-columns:1fr;padding:48px 0 30px;text-align:center}
+.hero p{margin-inline:auto}
+.hero-art{min-height:210px}
+.orb{width:210px}
+.controller{font-size:90px}
+.orbit{width:235px;height:90px}
+.games{grid-template-columns:1fr}
+.game p{min-height:0}
+.nav{height:66px}
+.pill{font-size:10px;padding:8px 10px}
+}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#top"><span class="mark">V</span><span>Vorin Games<small>PLAY • RELAX • REPEAT</small></span></a><nav class="links"><a href="#top">Beranda</a><a href="#permainan">Permainan</a><a href="#tentang">Tentang</a></nav><span class="pill">★ Main Gratis • Tanpa Taruhan</span></div></header>
+
+<header>
+<div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">V</span><span>Vorin Games<small>PLAY • RELAX • REPEAT</small></span></a>
+<nav class="links">
+<a href="#top">Beranda</a>
+<a href="#permainan">Permainan</a>
+<a href="#tentang">Tentang</a>
+</nav>
+<span class="pill">★ Main Gratis • Tanpa Taruhan</span>
+</div>
+</header>
+
 <main class="wrap" id="top">
-<section class="hero"><div><span class="eyebrow">GAME GRATIS • TANPA TARUHAN</span><h1>Main santai,<br><span class="grad">asah kemampuan.</span></h1><div class="tagline">PLAY • RELAX • REPEAT</div><p>Selamat datang di <b>Vorin Games</b> — tempat bermain mini game gratis langsung dari browser. Tidak perlu deposit atau membuat akun.</p></div><div class="hero-art"><div class="orbit"></div><div class="orb"><div class="controller">🎮</div></div></div></section>
-<div class="section-title" id="permainan"><h2>🎮 Pilih Permainan</h2><span class="pill">3 GAME TERSEDIA</span></div>
-<section class="games">
-<article class="game"><div class="emoji">🎲</div><h3>Tebak Angka</h3><p>Tebak angka rahasia dari 1 sampai 100. Seberapa cepat kamu menemukannya?</p><button class="btn" onclick="openGame('guess')">▶ Main Sekarang</button></article>
-<article class="game"><div class="emoji">🧠</div><h3>Memory Match</h3><p>Buka kartu dan temukan semua pasangan emoji yang sama.</p><button class="btn" onclick="openGame('memory')">▶ Main Sekarang</button></article>
-<article class="game"><div class="emoji">⚡</div><h3>Tes Refleks</h3><p>Tunggu warna berubah, lalu klik secepat mungkin untuk mengukur refleksmu.</p><button class="btn" onclick="openGame('reaction')">▶ Main Sekarang</button></article>
+<section class="hero">
+<div>
+<span class="eyebrow">GAME GRATIS • TANPA TARUHAN</span>
+<h1>Main santai,<br><span class="grad">asah kemampuan.</span></h1>
+<div class="tagline">PLAY • RELAX • REPEAT</div>
+<p>Selamat datang di <b>Vorin Games</b> — tempat bermain mini game gratis langsung dari browser. Tidak perlu deposit atau membuat akun.</p>
+</div>
+<div class="hero-art">
+<div class="orbit"></div>
+<div class="orb"><div class="controller">🎮</div></div>
+</div>
 </section>
-<section class="game-area" id="gameArea"><button class="btn" style="max-width:130px;margin-bottom:14px" onclick="closeGame()">← Kembali</button><div id="gameContent"></div></section>
-<section class="about" id="tentang"><h2>ⓘ Tentang Vorin Games</h2><p>Versi ini berisi permainan hiburan gratis. Website ini tidak menerima <strong>deposit, taruhan, atau transaksi uang</strong>. Main secara santai dan tetap jaga waktu bermain.</p></section>
-</main><footer class="foot">© 2026 <b>Vorin Games</b>. Dibuat untuk hiburan.</footer>
+
+<div class="section-title" id="permainan">
+<h2>🎮 Pilih Permainan</h2>
+<span class="pill">3 GAME TERSEDIA</span>
+</div>
+
+<section class="games">
+<article class="game">
+<div class="emoji">🎲</div>
+<h3>Tebak Angka</h3>
+<p>Tebak angka rahasia dari 1 sampai 100. Seberapa cepat kamu menemukannya?</p>
+<button class="btn" onclick="openGame('guess')">▶ Main Sekarang</button>
+</article>
+<article class="game">
+<div class="emoji">🧠</div>
+<h3>Memory Match</h3>
+<p>Buka kartu dan temukan semua pasangan emoji yang sama.</p>
+<button class="btn" onclick="openGame('memory')">▶ Main Sekarang</button>
+</article>
+<article class="game">
+<div class="emoji">⚡</div>
+<h3>Tes Refleks</h3>
+<p>Tunggu warna berubah, lalu klik secepat mungkin untuk mengukur refleksmu.</p>
+<button class="btn" onclick="openGame('reaction')">▶ Main Sekarang</button>
+</article>
+</section>
+
+<section class="game-area" id="gameArea">
+<button class="btn" style="max-width:130px;margin-bottom:14px" onclick="closeGame()">← Kembali</button>
+<div id="gameContent"></div>
+</section>
+
+<section class="about" id="tentang">
+<h2>ⓘ Tentang Vorin Games</h2>
+<p>Versi ini berisi permainan hiburan gratis. Website ini tidak menerima <strong>deposit, taruhan, atau transaksi uang</strong>. Main secara santai dan tetap jaga waktu bermain.</p>
+</section>
+</main>
+
+<footer class="foot">© 2026 <b>Vorin Games</b>. Dibuat untuk hiburan.</footer>
+
 <script>
-const area=document.getElementById('gameArea'),content=document.getElementById('gameContent');let secret=0,tries=0,first=null,lock=false,matches=0,reactionTimer=null,startAt=0;
-function openGame(which){area.classList.add('show');area.scrollIntoView({behavior:'smooth',block:'center'});if(which==='guess')guessGame();if(which==='memory')memoryGame();if(which==='reaction')reactionGame()}
-function closeGame(){area.classList.remove('show');if(reactionTimer)clearTimeout(reactionTimer)}
-function guessGame(){secret=Math.floor(Math.random()*100)+1;tries=0;content.innerHTML=`<h3>🔢 Tebak Angka</h3><p>Tebak angka dari 1 sampai 100.</p><input id="guessInput" type="number" min="1" max="100" placeholder="1–100"><br><button class="btn" onclick="checkGuess()">Tebak!</button><p class="msg" id="guessMsg">Ayo coba!</p><p id="tries">Jumlah percobaan: 0</p><button class="btn" onclick="guessGame()">Ulangi permainan</button>`}
-function checkGuess(){let v=Number(document.getElementById('guessInput').value),m=document.getElementById('guessMsg');if(!v||v<1||v>100){m.textContent='Masukkan angka 1 sampai 100.';return}tries++;document.getElementById('tries').textContent='Jumlah percobaan: '+tries;if(v===secret){m.textContent='🎉 Benar! Kamu berhasil dalam '+tries+' percobaan.'}else m.textContent=v<secret?'Terlalu kecil! Coba angka lebih besar.':'Terlalu besar! Coba angka lebih kecil.'}
-function memoryGame(){let emojis=['🍒','🍋','🍇','🍉','⭐','🚀','🎲','🐱'];let deck=[...emojis,...emojis].sort(()=>Math.random()-.5);first=null;lock=false;matches=0;content.innerHTML='<h3>🧠 Memory Match</h3><p>Temukan semua pasangan emoji yang sama.</p><div class="memory-grid" id="memoryGrid"></div><p class="msg" id="memoryMsg">Pasangan ditemukan: 0/8</p><button class="btn" onclick="memoryGame()">Acak ulang</button>';let grid=document.getElementById('memoryGrid');deck.forEach((e,i)=>{let b=document.createElement('button');b.className='memory-card';b.textContent='?';b.dataset.value=e;b.onclick=()=>flipCard(b);grid.appendChild(b)})}
-function flipCard(card){if(lock||card.disabled||card===first)return;card.textContent=card.dataset.value;if(!first){first=card;return}lock=true;if(first.dataset.value===card.dataset.value){first.disabled=true;card.disabled=true;first=null;lock=false;matches++;document.getElementById('memoryMsg').textContent='Pasangan ditemukan: '+matches+'/8'+(matches===8?' — Hebat, semua cocok! 🎉':'')}else{let prev=first;first=null;setTimeout(()=>{prev.textContent='?';card.textContent='?';lock=false},750)}}
-function reactionGame(){if(reactionTimer)clearTimeout(reactionTimer);content.innerHTML='<h3>⚡ Tes Refleks</h3><p>Tekan tombol di bawah untuk mulai. Tunggu sampai berubah hijau, lalu klik secepat mungkin!</p><div class="reaction-box" id="reactionBox" onclick="reactionClick()">Tekan untuk mulai</div><p class="msg" id="reactionMsg">Jangan klik sebelum warna berubah.</p>';let box=document.getElementById('reactionBox');box.className='reaction-box';box.dataset.state='start'}
-function reactionClick(){let box=document.getElementById('reactionBox'),msg=document.getElementById('reactionMsg'),state=box.dataset.state;if(state==='start'){box.dataset.state='wait';box.className='reaction-box wait';box.textContent='Tunggu warna hijau...';msg.textContent='Siap-siap!';reactionTimer=setTimeout(()=>{box.dataset.state='ready';box.className='reaction-box ready';box.textContent='KLIK SEKARANG!';startAt=performance.now()},1000+Math.random()*3500)}else if(state==='wait'){clearTimeout(reactionTimer);box.dataset.state='start';box.className='reaction-box';box.textContent='Tekan untuk coba lagi';msg.textContent='Terlalu cepat! Tunggu sampai hijau.'}else if(state==='ready'){let ms=Math.round(performance.now()-startAt);box.dataset.state='start';box.className='reaction-box';box.textContent='Coba lagi';msg.textContent='⚡ Waktu reaksimu: '+ms+' milidetik.'}}
-</script></body></html>
+const area=document.getElementById('gameArea'),content=document.getElementById('gameContent');
+let secret=0,tries=0,first=null,lock=false,matches=0,reactionTimer=null,startAt=0;
+
+function openGame(which){
+area.classList.add('show');
+area.scrollIntoView({behavior:'smooth',block:'center'});
+if(which==='guess')guessGame();
+if(which==='memory')memoryGame();
+if(which==='reaction')reactionGame();
+}
+
+function closeGame(){
+area.classList.remove('show');
+if(reactionTimer)clearTimeout(reactionTimer);
+}
+
+function guessGame(){
+secret=Math.floor(Math.random()*100)+1;
+tries=0;
+content.innerHTML=`<h3>🔢 Tebak Angka</h3><p>Tebak angka dari 1 sampai 100.</p><input id="guessInput" type="number" min="1" max="100" placeholder="1–100"><br><button class="btn" onclick="checkGuess()">Tebak!</button><p class="msg" id="guessMsg">Ayo coba!</p><p id="tries">Jumlah percobaan: 0</p><button class="btn" onclick="guessGame()">Ulangi permainan</button>`;
+}
+
+function checkGuess(){
+let v=Number(document.getElementById('guessInput').value);
+let m=document.getElementById('guessMsg');
+if(!v||v<1||v>100){
+m.textContent='Masukkan angka 1 sampai 100.';
+return;
+}
+tries++;
+document.getElementById('tries').textContent='Jumlah percobaan: '+tries;
+if(v===secret){
+m.textContent='🎉 Benar! Kamu berhasil dalam '+tries+' percobaan.';
+}else{
+m.textContent=v<secret?'Terlalu kecil! Coba angka lebih besar.':'Terlalu besar! Coba angka lebih kecil.';
+}
+}
+
+function memoryGame(){
+let emojis=['🍒','🍋','🍇','🍉','⭐','🚀','🎲','🐱'];
+let deck=[...emojis,...emojis].sort(()=>Math.random()-.5);
+first=null;
+lock=false;
+matches=0;
+content.innerHTML='<h3>🧠 Memory Match</h3><p>Temukan semua pasangan emoji yang sama.</p><div class="memory-grid" id="memoryGrid"></div><p class="msg" id="memoryMsg">Pasangan ditemukan: 0/8</p><button class="btn" onclick="memoryGame()">Acak ulang</button>';
+let grid=document.getElementById('memoryGrid');
+deck.forEach((e,i)=>{
+let b=document.createElement('button');
+b.className='memory-card';
+b.textContent='?';
+b.dataset.value=e;
+b.onclick=()=>flipCard(b);
+grid.appendChild(b);
+});
+}
+
+function flipCard(card){
+if(lock||card.disabled||card===first)return;
+card.textContent=card.dataset.value;
+if(!first){
+first=card;
+return;
+}
+lock=true;
+if(first.dataset.value===card.dataset.value){
+first.disabled=true;
+card.disabled=true;
+first=null;
+lock=false;
+matches++;
+document.getElementById('memoryMsg').textContent='Pasangan ditemukan: '+matches+'/8'+(matches===8?' — Hebat, semua cocok! 🎉':'');
+}else{
+let prev=first;
+first=null;
+setTimeout(()=>{
+prev.textContent='?';
+card.textContent='?';
+lock=false;
+},750);
+}
+}
+
+function reactionGame(){
+if(reactionTimer)clearTimeout(reactionTimer);
+content.innerHTML='<h3>⚡ Tes Refleks</h3><p>Tekan tombol di bawah untuk mulai. Tunggu sampai berubah hijau, lalu klik secepat mungkin!</p><div class="reaction-box" id="reactionBox" onclick="reactionClick()">Tekan untuk mulai</div><p class="msg" id="reactionMsg">Jangan klik sebelum warna berubah.</p>';
+let box=document.getElementById('reactionBox');
+box.className='reaction-box';
+box.dataset.state='start';
+}
+
+function reactionClick(){
+let box=document.getElementById('reactionBox');
+let msg=document.getElementById('reactionMsg');
+let state=box.dataset.state;
+if(state==='start'){
+box.dataset.state='wait';
+box.className='reaction-box wait';
+box.textContent='Tunggu warna hijau...';
+msg.textContent='Siap-siap!';
+reactionTimer=setTimeout(()=>{
+box.dataset.state='ready';
+box.className='reaction-box ready';
+box.textContent='KLIK SEKARANG!';
+startAt=performance.now();
+},1000+Math.random()*3500);
+}else if(state==='wait'){
+clearTimeout(reactionTimer);
+box.dataset.state='start';
+box.className='reaction-box';
+box.textContent='Tekan untuk coba lagi';
+msg.textContent='Terlalu cepat! Tunggu sampai hijau.';
+}else if(state==='ready'){
+let ms=Math.round(performance.now()-startAt);
+box.dataset.state='start';
+box.className='reaction-box';
+box.textContent='Coba lagi';
+msg.textContent='⚡ Waktu reaksimu: '+ms+' milidetik.';
+}
+}
+</script>
+
+</body>
+</html>
